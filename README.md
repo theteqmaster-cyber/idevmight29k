@@ -23,3 +23,7 @@ iDevMight29K exists as the flagship digital storefront representing the studio's
 ---
 
 *iDevMight29K — Innovation Forged in Code.*
+
+---
+
+*Built by **Mphathisi Ndlovu** (`Teqmaster` / `Mphatic`) under **M.P.A.S** · [mphathisi.com](https://mphathisi.com) · [iDevMight29K](https://idevmight29k.vercel.app) · [@theteqmaster-cyber](https://github.com/theteqmaster-cyber)*
